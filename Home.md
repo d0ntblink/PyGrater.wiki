@@ -1,5 +1,5 @@
 ### Welcome to the PyGrater wiki!
-
+![pygrater logo][pygrater-logo]
 **_An elegant way to search Google using the cli_**
 
 ### Table of Content
