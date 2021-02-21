@@ -1,6 +1,13 @@
 ### Welcome to the PyGrater wiki!
 ![pygrater logo][pygrater-logo]
+
 **_An elegant way to search Google using the cli_**
 
 ### Table of Content
 * [PyGrater Usage](https://github.com/d0ntblink/pygrater/wiki/PyGrater-Usage)
+
+[pygrater-logo]: /images/logo.png
+
+
+
+
