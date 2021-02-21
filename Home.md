@@ -6,7 +6,7 @@
 ### Table of Content
 * [PyGrater Usage](https://github.com/d0ntblink/pygrater/wiki/PyGrater-Usage)
 
-[pygrater-logo]: /images/logo.png
+[pygrater-logo]: https://github.com/d0ntblink/pygrater/blob/master/images/logo.png?raw=true
 
 
 
