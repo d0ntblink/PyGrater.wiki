@@ -18,7 +18,7 @@ pygrater -h
 ```
 There is currently a Makefile in the works to automatically install PyGrater and its dependencies in you local bin folder so you can use pygrater anywhere in your CLI.
 For now, just move the Bash folder and its content from  this repository to /usr/local/bin.
-### How to Use PyGrater in Other Platforms
+### How to Use PyGrater on Other Platforms
 Other platforms should use python directly to interact with PyGrater.
 ```Bash
 git clone https://github.com/d0ntblink/pygrater
