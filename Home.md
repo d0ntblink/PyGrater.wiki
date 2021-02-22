@@ -3,7 +3,7 @@
 
 **_An elegant way to search Google using the cli_**
 
-### Table of Content
+### Table of Contents
 * [PyGrater Usage](https://github.com/d0ntblink/pygrater/wiki/PyGrater-Usage)
 
 [pygrater-logo]: https://github.com/d0ntblink/pygrater/blob/master/images/logo.png?raw=true
