@@ -1,3 +1,7 @@
+**Navigation**
+* [Home](https://github.com/d0ntblink/pygrater/wiki)
+* [Usage](https://github.com/d0ntblink/pygrater/wiki/PyGrater-Usage)  
+___
 Collaborating Work of:
 * [EmbersAtDawn](https://github.com/EmbersAtDawn)
 * [zclaypack](https://github.com/zclaypack)
