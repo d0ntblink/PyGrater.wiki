@@ -1,4 +1,4 @@
-**Navigation**
+**Navigation**  
 * [Home](https://github.com/d0ntblink/pygrater/wiki)
 * [PyGrater Usage](https://github.com/d0ntblink/pygrater/wiki/PyGrater-Usage)  
 ___
