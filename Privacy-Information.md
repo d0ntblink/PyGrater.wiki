@@ -1,4 +1,4 @@
-# Privacy
+# Data Privacy
 We do not log any of your data when you use this PyGrater.  
 
 The upside to using PyGrater instead of doing a search in your browser, is that you are not logged in to any account that may tie directly back to you.  
